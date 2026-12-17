@@ -1,122 +1,212 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+
+import './App.css';
+import landingPagePic from './assets/LandingpagePic.png';
+
+const roles = [
+  {
+    icon: '🎁',
+    title: 'Donate essentials',
+    description:
+      'Have extra blankets or warm jackets? Your unused essentials can bring warmth to someone who needs them.',
+    action: 'Become a Donor',
+    link: '#donate',
+  },
+  {
+    icon: '🏠',
+    title: 'Request support',
+    description:
+      'Shelters can share their winter needs and receive donations based on their actual requirements.',
+    action: 'Register a Shelter',
+    link: '#shelters',
+  },
+  {
+    icon: '🤝',
+    title: 'Volunteer your time',
+    description:
+      'Help collect, transport and deliver winter essentials to shelters and communities.',
+    action: 'Join as Volunteer',
+    link: '#volunteer',
+  },
+];
+
+const steps = [
+  {
+    number: '01',
+    icon: '📦',
+    title: 'Collect',
+    description:
+      'Donors register blankets and jackets that are ready to help someone stay warm.',
+  },
+  {
+    number: '02',
+    icon: '🎯',
+    title: 'Match',
+    description:
+      'Our smart matching system identifies shelters with the greatest unmet needs.',
+  },
+  {
+    number: '03',
+    icon: '🚚',
+    title: 'Deliver',
+    description:
+      'Volunteers collect and deliver donations to the shelters that need them.',
+  },
+];
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className="app">
+      <header className="navbar">
+        <a href="#home" className="brand">
+          <span className="brand-icon">❄</span>
+          <span>blanket<span className="brand-highlight">run</span></span>
+        </a>
 
-      <div className="ticks"></div>
+        <nav className="nav-links">
+          <a href="#home">Home</a>
+          <a href="#about">About us</a>
+          <a href="#how-it-works">How it works</a>
+          <a href="#join">Get involved</a>
+        </nav>
 
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
+        <div className="nav-actions">
+          <a href="#login" className="login-link">Log in</a>
+          <a href="#join" className="nav-button">Get started <span>↗</span></a>
         </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
+      </header>
 
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      <main>
+        <section className="hero" id="home">
+          <div className="hero-content">
+            <span className="eyebrow">
+              <span className="eyebrow-dot"></span>
+              WARMTH BEGINS WITH YOU
+            </span>
+
+            <h1>
+              A little warmth.
+              <br />
+              <span>A big difference.</span>
+            </h1>
+
+            <p className="hero-description">
+              Every winter, someone needs a little extra warmth.
+              Blanket Run brings donors, shelters and volunteers
+              together to make sure no blanket goes where it
+              isn't needed — and no one is left out in the cold.
+            </p>
+
+            <div className="hero-actions">
+              <a href="#join" className="primary-button">
+                Be someone's warmth <span>→</span>
+              </a>
+              <a href="#how-it-works" className="secondary-button">
+                Discover how it works <span>↗</span>
+              </a>
+            </div>
+
+            <div className="hero-note">
+              <span>📍</span>
+              Starting in Asansol, West Bengal
+            </div>
+          </div>
+
+          <div className="hero-visual">
+  <img
+    src={landingPagePic}
+    alt="Blanket Run winter donation campaign"
+    className="hero-photo"
+  />
+</div>
+        </section>
+
+        <section className="impact-strip" aria-label="Our mission">
+          <div>
+            <span className="impact-icon">💚</span>
+            <p>Every donation matters</p>
+          </div>
+          <span className="impact-divider"></span>
+          <div>
+            <span className="impact-icon">🤲</span>
+            <p>Powered by community</p>
+          </div>
+          <span className="impact-divider"></span>
+          <div>
+            <span className="impact-icon">📍</span>
+            <p>Focused on local needs</p>
+          </div>
+        </section>
+
+        <section className="join-section" id="join">
+          <div className="section-heading">
+            <span className="eyebrow">THERE'S A PLACE FOR EVERYONE</span>
+            <h2>How would you like to <span>make a difference?</span></h2>
+            <p>
+              Whether you have something to give, a need to share,
+              or time to spare — you can be part of the change.
+            </p>
+          </div>
+
+          <div className="role-grid">
+            {roles.map((role) => (
+              <article className="role-card" key={role.title}>
+                <div className="role-icon">{role.icon}</div>
+                <h3>{role.title}</h3>
+                <p>{role.description}</p>
+                <a href={role.link} className="role-link">
+                  {role.action} <span>→</span>
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="how-section" id="how-it-works">
+          <div className="how-intro" id="about">
+            <span className="eyebrow">SIMPLE STEPS. REAL IMPACT.</span>
+            <h2>From your hands to <span>someone's heart.</span></h2>
+            <p>
+              We make it easier to get the right winter essentials
+              to the right people, at the right time.
+            </p>
+          </div>
+
+          <div className="steps-grid">
+            {steps.map((step) => (
+              <article className="step-card" key={step.number}>
+                <div className="step-top">
+                  <span className="step-number">{step.number}</span>
+                  <span className="step-icon">{step.icon}</span>
+                </div>
+                <h3>{step.title}</h3>
+                <p>{step.description}</p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section className="closing-section">
+          <div>
+            <span className="eyebrow">THIS WINTER, LET'S DO MORE</span>
+            <h2>Warm hearts. Warm homes. <span>One community.</span></h2>
+            <p>Be the reason someone's winter feels a little warmer.</p>
+          </div>
+          <a href="#join" className="closing-button">
+            Join Blanket Run <span>→</span>
+          </a>
+        </section>
+      </main>
+
+      <footer className="footer">
+        <a href="#home" className="brand footer-brand">
+          <span className="brand-icon">❄</span>
+          <span>blanket<span className="brand-highlight">run</span></span>
+        </a>
+        <p>Made with warmth in Asansol, West Bengal. ♥</p>
+        <span className="copyright">© 2026 Blanket Run</span>
+      </footer>
+    </div>
+  );
 }
 
-export default App
+export default App;
