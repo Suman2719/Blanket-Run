@@ -13,6 +13,13 @@ dist/
 !.env.example
 
 # Terraform
+# Terraform plan files
+*.tfplan
+*.plan
+tfplan
+
+# Terraform state lock
+.terraform.tfstate.lock.info
 **/.terraform/
 *.tfstate
 *.tfstate.*
