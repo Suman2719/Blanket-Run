@@ -1,0 +1,134 @@
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  color: #30483e;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 15px 16px;
+  border: 1px solid #dedfd7;
+  border-radius: 7px;
+  background: #fff;
+  color: #263d33;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus {
+  border-color: #315e4c;
+  box-shadow: 0 0 0 3px rgba(49, 94, 76, 0.1);
+}
+
+.form-group input::placeholder {
+  color: #a3aaa3;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.password-wrapper input {
+  padding-right: 65px;
+}
+
+input::-ms-reveal,
+input::-ms-clear {
+  display: none;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  color: #315e4c;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+}
+
+.remember-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #68756d;
+  cursor: pointer;
+}
+
+.remember-option input {
+  accent-color: #315e4c;
+  cursor: pointer;
+}
+
+.login-options a,
+.register-prompt a {
+  color: #315e4c;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.login-options a:hover,
+.register-prompt a:hover {
+  text-decoration: underline;
+}
+
+.login-button {
+  width: 100%;
+  padding: 15px;
+  background: #1d493b;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.login-button:hover {
+  background: #14382e;
+  transform: translateY(-1px);
+}
+
+.login-button span {
+  margin-left: 8px;
+}
+
+.register-prompt {
+  text-align: center;
+  color: #7a847d;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+@media (max-width: 480px) {
+  .login-options {
+    align-items: flex-start;
+    font-size: 12px;
+  }
+}

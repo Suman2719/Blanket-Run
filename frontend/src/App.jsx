@@ -28,6 +28,7 @@ function App() {
       <Route path="/admin/dashboard" element={<AdminDashboard />} />
 
       <Route path="*" element={<Navigate to="/" replace />} />
+      <Route path="/forgot-password" element={<div>Forgot Password page coming soon.</div>} />
     </Routes>
   );
 }

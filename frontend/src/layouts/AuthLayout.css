@@ -1,0 +1,153 @@
+
+.auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #faf8f3;
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT PANEL */
+
+.auth-left {
+  background: #173f35;
+  color: #fff;
+  padding: 45px 9%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.auth-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0px;
+  color: #fff;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-weight: bold;
+}
+.auth-brand-icon {
+  margin-right: 8px;
+}
+
+.auth-brand > span:first-child {
+  color: #e8a66b;
+}
+
+.auth-brand .brand-highlight {
+  color: #e8a66b;
+}
+
+.auth-message {
+  max-width: 520px;
+}
+
+.auth-eyebrow {
+  color: #e8a66b;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.auth-message h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(36px, 4vw, 56px);
+  line-height: 1.2;
+  font-weight: normal;
+  margin: 22px 0;
+}
+
+.auth-message h1 span {
+  color: #e8a66b;
+}
+
+.auth-message p {
+  color: #d1ddd7;
+  font-size: 16px;
+  line-height: 1.8;
+  max-width: 420px;
+}
+
+.auth-footer {
+  color: #bdcdc5;
+  font-size: 13px;
+}
+
+/* RIGHT PANEL */
+
+.auth-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 30px;
+}
+
+.auth-form-container {
+  width: 100%;
+  max-width: 430px;
+}
+
+.back-home {
+  display: inline-block;
+  color: #61716a;
+  font-size: 14px;
+  text-decoration: none;
+  margin-bottom: 65px;
+}
+
+.back-home:hover {
+  color: #173f35;
+}
+
+.auth-heading {
+  margin-bottom: 32px;
+}
+
+.auth-heading h2 {
+  color: #173f35;
+  font-family: Georgia, serif;
+  font-size: 36px;
+  font-weight: normal;
+  margin-bottom: 10px;
+}
+
+.auth-heading p {
+  color: #78827c;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 800px) {
+  .auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-left {
+    min-height: 300px;
+    padding: 30px 8%;
+  }
+
+  .auth-message {
+    margin: 55px 0 35px;
+  }
+
+  .auth-message h1 {
+    font-size: 36px;
+  }
+
+  .auth-footer {
+    margin-top: 10px;
+  }
+
+  .auth-right {
+    padding: 45px 25px;
+  }
+
+  .back-home {
+    margin-bottom: 40px;
+  }
+}
