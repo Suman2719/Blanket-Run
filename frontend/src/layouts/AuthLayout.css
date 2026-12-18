@@ -3,6 +3,7 @@
   min-height: 100vh;
   display: grid;
   grid-template-columns: 1fr 1fr;
+  align-items: start;
   background: #faf8f3;
   font-family: Arial, sans-serif;
 }
@@ -10,6 +11,10 @@
 /* LEFT PANEL */
 
 .auth-left {
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  overflow: hidden;
   background: #173f35;
   color: #fff;
   padding: 45px 9%;
@@ -21,13 +26,14 @@
 .auth-brand {
   display: inline-flex;
   align-items: center;
-  gap: 0px;
+  gap: 0;
   color: #fff;
   text-decoration: none;
   font-family: Georgia, serif;
   font-size: 27px;
   font-weight: bold;
 }
+
 .auth-brand-icon {
   margin-right: 8px;
 }
@@ -78,8 +84,9 @@
 /* RIGHT PANEL */
 
 .auth-right {
+  min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
   padding: 45px 30px;
 }
@@ -127,7 +134,9 @@
   }
 
   .auth-left {
+    height: auto;
     min-height: 300px;
+    position: relative;
     padding: 30px 8%;
   }
 
@@ -144,6 +153,7 @@
   }
 
   .auth-right {
+    min-height: auto;
     padding: 45px 25px;
   }
 

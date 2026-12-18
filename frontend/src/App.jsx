@@ -1,12 +1,14 @@
 
 import './App.css';
 
+
 import { Routes, Route, Navigate } from 'react-router-dom';
 
 import Home from './pages/Home';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import PendingApproval from './pages/PendingApproval';
+import ForgotPassword from './pages/ForgotPassword';
 
 import DonorDashboard from './pages/donor/DonorDashboard';
 import ShelterDashboard from './pages/shelter/ShelterDashboard';
@@ -28,7 +30,7 @@ function App() {
       <Route path="/admin/dashboard" element={<AdminDashboard />} />
 
       <Route path="*" element={<Navigate to="/" replace />} />
-      <Route path="/forgot-password" element={<div>Forgot Password page coming soon.</div>} />
+      <Route path="/forgot-password" element={<ForgotPassword/>} />
     </Routes>
   );
 }
