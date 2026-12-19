@@ -137,3 +137,56 @@
   -webkit-appearance: none;
   margin: 0;
 }
+
+.auth-error {
+  padding: 12px;
+  background: #fbe9e7;
+  border-radius: 6px;
+  color: #a52d24;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.auth-success {
+  padding: 12px;
+  background: #eaf3ec;
+  border-radius: 6px;
+  color: #24583d;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.verification-message {
+  color: #647168;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.register-button:disabled,
+.resend-code-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.resend-code-button {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  color: #315e4c;
+  border: 1px solid #315e4c;
+  border-radius: 7px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.resend-code-button:hover {
+  background: #f2f5f1;
+}
+
+.register-login-link {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}
