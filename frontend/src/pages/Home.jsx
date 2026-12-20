@@ -1,3 +1,4 @@
+
 import landingPagePic from '../assets/LandingpagePic.png';
 
 const roles = [
@@ -7,7 +8,7 @@ const roles = [
     description:
       'Have extra blankets or warm jackets? Your unused essentials can bring warmth to someone who needs them.',
     action: 'Become a Donor',
-    link: '#donate',
+    link: '/login',
   },
   {
     icon: '🏠',
@@ -15,7 +16,7 @@ const roles = [
     description:
       'Shelters can share their winter needs and receive donations based on their actual requirements.',
     action: 'Register a Shelter',
-    link: '#shelters',
+    link: '/login',
   },
   {
     icon: '🤝',
@@ -23,7 +24,7 @@ const roles = [
     description:
       'Help collect, transport and deliver winter essentials to shelters and communities.',
     action: 'Join as Volunteer',
-    link: '#volunteer',
+    link: '/login',
   },
 ];
 
@@ -68,8 +69,9 @@ function Home() {
         </nav>
 
         <div className="nav-actions">
-          <a href="#login" className="login-link">Log in</a>
-          <a href="#join" className="nav-button">Get started <span>↗</span></a>
+          <a href="/register" className="nav-button">
+            Get started <span>↗</span>
+          </a>
         </div>
       </header>
 
@@ -95,7 +97,7 @@ function Home() {
             </p>
 
             <div className="hero-actions">
-              <a href="#join" className="primary-button">
+              <a href="/register" className="primary-button">
                 Be someone's warmth <span>→</span>
               </a>
               <a href="#how-it-works" className="secondary-button">
@@ -110,12 +112,12 @@ function Home() {
           </div>
 
           <div className="hero-visual">
-  <img
-    src={landingPagePic}
-    alt="Blanket Run winter donation campaign"
-    className="hero-photo"
-  />
-</div>
+            <img
+              src={landingPagePic}
+              alt="Blanket Run winter donation campaign"
+              className="hero-photo"
+            />
+          </div>
         </section>
 
         <section className="impact-strip" aria-label="Our mission">
@@ -138,7 +140,9 @@ function Home() {
         <section className="join-section" id="join">
           <div className="section-heading">
             <span className="eyebrow">THERE'S A PLACE FOR EVERYONE</span>
-            <h2>How would you like to <span>make a difference?</span></h2>
+            <h2>
+              How would you like to <span>make a difference?</span>
+            </h2>
             <p>
               Whether you have something to give, a need to share,
               or time to spare — you can be part of the change.
@@ -162,7 +166,9 @@ function Home() {
         <section className="how-section" id="how-it-works">
           <div className="how-intro" id="about">
             <span className="eyebrow">SIMPLE STEPS. REAL IMPACT.</span>
-            <h2>From your hands to <span>someone's heart.</span></h2>
+            <h2>
+              From your hands to <span>someone's heart.</span>
+            </h2>
             <p>
               We make it easier to get the right winter essentials
               to the right people, at the right time.
@@ -186,10 +192,12 @@ function Home() {
         <section className="closing-section">
           <div>
             <span className="eyebrow">THIS WINTER, LET'S DO MORE</span>
-            <h2>Warm hearts. Warm homes. <span>One community.</span></h2>
+            <h2>
+              Warm hearts. Warm homes. <span>One community.</span>
+            </h2>
             <p>Be the reason someone's winter feels a little warmer.</p>
           </div>
-          <a href="#join" className="closing-button">
+          <a href="/register" className="closing-button">
             Join Blanket Run <span>→</span>
           </a>
         </section>

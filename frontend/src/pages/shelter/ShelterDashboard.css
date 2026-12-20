@@ -1,0 +1,296 @@
+
+.shelter-dashboard {
+  min-height: 100vh;
+  background: #f7f5f0;
+  color: #26352f;
+  padding-bottom: 50px;
+}
+
+.shelter-header {
+  background: #263f36;
+  color: white;
+  padding: 32px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.shelter-header h1 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.shelter-header p {
+  color: #d4dfd8;
+  margin: 0;
+}
+
+.shelter-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #a7c8a9;
+}
+
+.shelter-logout,
+.shelter-refresh,
+.shelter-edit {
+  border: 1px solid #b7c8bb;
+  border-radius: 7px;
+  padding: 10px 17px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.shelter-logout {
+  background: transparent;
+  color: white;
+}
+
+.shelter-content {
+  width: min(1100px, 90%);
+  margin: 30px auto;
+}
+
+.shelter-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.shelter-stat,
+.shelter-form-section,
+.shelter-need-card {
+  background: white;
+  border: 1px solid #e8e6df;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.shelter-stat span {
+  display: block;
+  color: #727b73;
+  font-size: 13px;
+}
+
+.shelter-stat strong {
+  display: block;
+  font-size: 28px;
+  margin-top: 10px;
+  color: #315a45;
+}
+
+.shelter-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.shelter-section-heading h2 {
+  margin: 7px 0 0;
+  font-size: 22px;
+}
+
+.shelter-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.shelter-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #46564b;
+}
+
+.shelter-form input,
+.shelter-form select {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d9ded7;
+  border-radius: 7px;
+  padding: 12px;
+  background: #fff;
+  color: #26352f;
+  font: inherit;
+}
+
+.shelter-form input:focus,
+.shelter-form select:focus {
+  outline: 2px solid #a7c8a9;
+  border-color: #63896a;
+}
+
+.shelter-form-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.shelter-form-actions button {
+  background: #315a45;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.shelter-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.shelter-form-actions .shelter-cancel {
+  background: #e9ede8;
+  color: #34483a;
+}
+
+.shelter-error {
+  color: #b42318;
+  margin-top: 15px;
+}
+
+.shelter-success {
+  color: #247342;
+  margin-top: 15px;
+}
+
+.shelter-needs-section {
+  margin-top: 35px;
+}
+
+.shelter-refresh {
+  background: white;
+  color: #315a45;
+}
+
+.shelter-empty {
+  background: white;
+  border: 1px dashed #cbd5cb;
+  border-radius: 10px;
+  padding: 25px;
+  color: #69756c;
+  text-align: center;
+}
+
+.shelter-needs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.shelter-need-card {
+  padding: 20px;
+}
+
+.shelter-need-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.shelter-need-top h3 {
+  margin: 0 0 6px;
+  font-size: 18px;
+}
+
+.shelter-need-top span {
+  color: #778178;
+  font-size: 12px;
+}
+
+.shelter-urgency {
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 10px !important;
+  font-weight: 700;
+}
+
+.shelter-urgency.high {
+  color: #a52b24;
+  background: #fde9e7;
+}
+
+.shelter-urgency.medium {
+  color: #94651b;
+  background: #fff3d9;
+}
+
+.shelter-urgency.low {
+  color: #267247;
+  background: #e5f4e9;
+}
+
+.shelter-quantity-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0eb;
+  font-size: 13px;
+}
+
+.shelter-quantity-row span {
+  color: #68746b;
+}
+
+.shelter-quantity-row.unmet {
+  color: #a34a2d;
+  font-weight: 700;
+}
+
+.shelter-progress {
+  height: 7px;
+  background: #e9eee8;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-top: 17px;
+}
+
+.shelter-progress-fill {
+  height: 100%;
+  background: #6c9a72;
+  border-radius: 10px;
+}
+
+.shelter-season {
+  color: #778178;
+  font-size: 12px;
+  margin: 14px 0;
+}
+
+.shelter-edit {
+  width: 100%;
+  background: #f3f6f1;
+  color: #315a45;
+}
+
+@media (max-width: 700px) {
+  .shelter-header {
+    padding: 25px 5%;
+  }
+
+  .shelter-header h1 {
+    font-size: 23px;
+  }
+
+  .shelter-stats,
+  .shelter-form-grid,
+  .shelter-needs-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .shelter-section-heading {
+    align-items: flex-start;
+  }
+}

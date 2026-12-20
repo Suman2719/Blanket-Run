@@ -1,0 +1,345 @@
+
+.volunteer-dashboard {
+  min-height: 100vh;
+  background: #f7f5f0;
+  color: #26352f;
+  padding-bottom: 50px;
+}
+
+.volunteer-header {
+  background: #263f36;
+  color: white;
+  padding: 32px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.volunteer-header h1 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.volunteer-header p {
+  color: #d4dfd8;
+  margin: 0;
+  max-width: 650px;
+}
+
+.volunteer-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  color: #a7c8a9;
+}
+
+.volunteer-logout,
+.volunteer-refresh {
+  border: 1px solid #b7c8bb;
+  border-radius: 7px;
+  padding: 10px 17px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.volunteer-logout {
+  background: transparent;
+  color: white;
+}
+
+.volunteer-content {
+  width: min(1100px, 90%);
+  margin: 30px auto;
+}
+
+.volunteer-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 30px;
+}
+
+.volunteer-stat {
+  background: white;
+  border: 1px solid #e8e6df;
+  border-radius: 12px;
+  padding: 22px;
+}
+
+.volunteer-stat span {
+  display: block;
+  color: #727b73;
+  font-size: 13px;
+}
+
+.volunteer-stat strong {
+  display: block;
+  font-size: 28px;
+  margin-top: 10px;
+  color: #315a45;
+}
+
+.volunteer-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.volunteer-section-heading h2 {
+  margin: 7px 0;
+  font-size: 23px;
+}
+
+.volunteer-section-heading p {
+  color: #778178;
+  margin: 5px 0;
+  font-size: 13px;
+}
+
+.volunteer-refresh {
+  background: white;
+  color: #315a45;
+}
+
+.volunteer-refresh:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.volunteer-alert {
+  padding: 13px 16px;
+  border-radius: 8px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.volunteer-alert.error {
+  color: #a52b24;
+  background: #fde9e7;
+}
+
+.volunteer-alert.success {
+  color: #267247;
+  background: #e5f4e9;
+}
+
+.volunteer-empty {
+  background: white;
+  border: 1px dashed #cbd5cb;
+  border-radius: 10px;
+  padding: 25px;
+  color: #69756c;
+  text-align: center;
+}
+
+.volunteer-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.volunteer-donation-card,
+.volunteer-claim-card {
+  background: white;
+  border: 1px solid #e8e6df;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.volunteer-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 10px;
+}
+
+.volunteer-card-heading h3 {
+  margin: 6px 0 0;
+  font-size: 19px;
+}
+
+.volunteer-available {
+  background: #e5f4e9;
+  color: #267247;
+  border-radius: 20px;
+  padding: 6px 10px;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.volunteer-detail {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #f0f0eb;
+  font-size: 13px;
+}
+
+.volunteer-detail span {
+  color: #68746b;
+}
+
+.volunteer-address {
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.volunteer-address p,
+.volunteer-description {
+  color: #778178;
+  line-height: 1.5;
+}
+
+.volunteer-matches {
+  border-top: 1px solid #e8e6df;
+  margin-top: 18px;
+  padding-top: 15px;
+}
+
+.volunteer-matches h4 {
+  margin: 0 0 13px;
+  font-size: 15px;
+}
+
+.volunteer-no-match {
+  color: #778178;
+  font-size: 13px;
+}
+
+.volunteer-match {
+  background: #f5f7f2;
+  border: 1px solid #e5e9df;
+  border-radius: 9px;
+  padding: 13px;
+  margin-top: 10px;
+}
+
+.volunteer-match-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  font-size: 12px;
+}
+
+.volunteer-match-info span {
+  color: #6c786d;
+}
+
+.volunteer-match-score {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 12px;
+  color: #315a45;
+  font-size: 12px;
+}
+
+.volunteer-claim-button,
+.volunteer-claim-actions button {
+  width: 100%;
+  margin-top: 12px;
+  border: none;
+  border-radius: 7px;
+  background: #315a45;
+  color: white;
+  padding: 11px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.volunteer-claim-button:disabled,
+.volunteer-claim-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.volunteer-claims-section {
+  margin-top: 40px;
+}
+
+.volunteer-claims-list {
+  display: grid;
+  gap: 13px;
+}
+
+.volunteer-claim-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.volunteer-claim-card h3 {
+  margin: 0 0 7px;
+}
+
+.volunteer-claim-card p {
+  font-size: 11px;
+  color: #778178;
+  word-break: break-all;
+}
+
+.volunteer-status {
+  display: inline-block;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  background: #fff3d9;
+  color: #94651b;
+}
+
+.volunteer-status.picked_up {
+  background: #e6efff;
+  color: #345d9c;
+}
+
+.volunteer-status.delivered {
+  background: #e5f4e9;
+  color: #267247;
+}
+
+.volunteer-claim-actions {
+  min-width: 170px;
+}
+
+.volunteer-claim-actions button {
+  margin: 0;
+}
+
+.volunteer-complete {
+  color: #267247;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .volunteer-header {
+    padding: 25px 5%;
+  }
+
+  .volunteer-header h1 {
+    font-size: 23px;
+  }
+
+  .volunteer-stats,
+  .volunteer-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .volunteer-section-heading {
+    align-items: flex-start;
+  }
+
+  .volunteer-claim-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .volunteer-claim-actions {
+    width: 100%;
+  }
+}
