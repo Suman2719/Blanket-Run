@@ -27,7 +27,9 @@ resource "aws_cognito_user_pool" "blanket_run" {
       priority = 1
     }
   }
-
+  lambda_config {
+    post_confirmation = aws_lambda_function.post_confirmation.arn
+  }
   tags = {
     Project     = "BlanketRun"
     Environment = "Hackathon"

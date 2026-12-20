@@ -39,3 +39,5 @@ npm-debug.log*
 # Operating system
 .DS_Store
 Thumbs.db
+# Lambda deployment packages
+*.zip

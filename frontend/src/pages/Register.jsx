@@ -100,9 +100,14 @@ function Register() {
 
     try {
       await confirmSignUp({
-        username: email,
-        confirmationCode: confirmationCode.trim(),
-      });
+  username: email,
+  confirmationCode: confirmationCode.trim(),
+  options: {
+    clientMetadata: {
+      profile: JSON.stringify(pendingProfile),
+    },
+  },
+});
 
       setStep('success');
       setMessage('Your email address has been successfully verified.');
@@ -394,15 +399,14 @@ function Register() {
           <p className="auth-success">{message}</p>
 
           <p className="verification-message">
-            Your authentication account has been verified. Your additional
-            registration details still need to be saved through our backend.
+              Your profile has been created successfully.
           </p>
 
           <p className="approval-note">
             {pendingProfile?.role === 'shelter' ||
             pendingProfile?.role === 'volunteer'
               ? 'Your registration will require administrator approval after your profile is submitted.'
-              : 'Your donor profile will be completed after your registration details are submitted.'}
+              : 'Your account is ready. You can now sign in to Blanket Run.'}
           </p>
 
           <Link to="/login" className="register-button register-login-link">

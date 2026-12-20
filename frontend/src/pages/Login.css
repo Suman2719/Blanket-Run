@@ -132,3 +132,27 @@ input::-ms-clear {
     font-size: 12px;
   }
 }
+
+.login-error {
+  padding: 12px 14px;
+  background: #fff0ed;
+  color: #a33d2c;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.login-success {
+  padding: 12px 14px;
+  background: #eaf4ec;
+  color: #285d3c;
+  border-radius: 7px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.login-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
